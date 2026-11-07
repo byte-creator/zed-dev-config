@@ -1,0 +1,23 @@
+{
+  "buffer_font_family": "JetBrains Mono",
+  "tab_size": 4,
+  "hard_tabs": false,
+  "format_on_save": "on",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "preferred_line_length": 100,
+  "wrap_guides": [100],
+  "autosave": "off",
+  "inlay_hints": {"enabled": true},
+  "show_signature_help_after_edits": true,
+  "file_scan_exclusions": [
+    "**/.git", "**/.DS_Store", "**/.local", "**/.venv",
+    "**/node_modules", "**/build", "**/target", "**/coverage",
+    "**/__pycache__", "**/.mvn/repository"
+  ],
+  "languages": {
+    "JSON": {"tab_size": 2},
+    "JSONC": {"tab_size": 2},
+    "Markdown": {"soft_wrap": "editor_width", "format_on_save": "off"}
+  }
+}
