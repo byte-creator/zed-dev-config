@@ -1,9 +1,9 @@
-# 本次配置与验收记录
+# 历史配置与验收记录
 
-日期：2026-10-25。
+**简体中文** · [English](validation.en.md)
 
-配置目录：`/Users/freeforge/Documents/zed-dev-config`。
-本机安装的 Zed 版本：1.25.3。
+日期 2026-10-25。本记录对应跨平台改造前的版本。
+本机安装的 Zed 版本为 1.25.3。
 
 ## 已完成
 
@@ -18,37 +18,10 @@
 ## 编辑器内待验收
 
 Zed 界面读取超时，CLI 打开工作区的请求也未完成响应。
-此次等待中的 CLI 请求清理结果：62193。
-保留现有 Zed 应用运行。
-因此没有把窗口打开、补全、保存修复、断点命中或测试界面标为验收通过。
-
-检查时已安装的扩展：html, toml。
+检查时已安装 HTML 和 TOML 扩展。
 本包所需扩展中尚未确认安装的项目：java, yaml。
 已启用这些扩展的自动安装；Zed 恢复正常响应并连接扩展服务后应再次检查。
 之前的 Zed 日志中有扩展服务 TLS 连接失败记录。
 本次直接查询官方扩展服务也返回 HTTP 403。
 
-人工验收步骤见 `docs/editor-checklist.md`。
-原有 VS Code 配置未修改。
-
-## 使用
-
-```bash
-cd /Users/freeforge/Documents/zed-dev-config
-bash scripts/open.sh
-```
-
-单独打开 Python：
-
-```bash
-bash scripts/open.sh python
-```
-
-再次验收：
-
-```bash
-bash scripts/doctor.sh
-bash scripts/verify.sh
-```
-
-详细日志：`.local/reports/verification.txt`。
+当前的安装和验收命令见 [简体中文 README](../README.md)。详细日志位于 `.local/reports/verification.txt`。

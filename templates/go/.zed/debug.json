@@ -4,16 +4,6 @@
     "adapter": "Delve",
     "request": "launch",
     "cwd": "$ZED_WORKTREE_ROOT",
-    "env": {
-      "PATH": "/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home/bin:/Users/freeforge/Documents/zed-dev-config/.local/bin:/opt/homebrew/opt/llvm/bin:/Users/freeforge/.cargo/bin:/usr/local/go/bin:/opt/homebrew/opt/node@24/bin:/opt/homebrew/bin:/Users/freeforge/.qoder/entry:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/opt/homebrew/sbin:/Users/freeforge/.local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Users/freeforge/.codex/tmp/arg0/codex-arg0tTy5VI:/Users/freeforge/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/freeforge/Library/pnpm/bin:/Users/freeforge/.docker/bin:/Users/freeforge/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Applications/ChatGPT.app/Contents/Resources:/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS",
-      "JAVA_HOME": "/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home",
-      "GOPATH": "/Users/freeforge/Documents/zed-dev-config/.local/go",
-      "GOCACHE": "/Users/freeforge/Documents/zed-dev-config/.local/cache/go-build",
-      "STATICCHECK_CACHE": "/Users/freeforge/Documents/zed-dev-config/.local/cache/staticcheck",
-      "UV_CACHE_DIR": "/Users/freeforge/Documents/zed-dev-config/.local/cache/uv",
-      "npm_config_cache": "/Users/freeforge/Documents/zed-dev-config/.local/cache/npm",
-      "UV_PYTHON_DOWNLOADS": "never"
-    },
     "mode": "debug",
     "program": "$ZED_WORKTREE_ROOT"
   },
@@ -22,16 +12,6 @@
     "adapter": "Delve",
     "request": "launch",
     "cwd": "$ZED_WORKTREE_ROOT",
-    "env": {
-      "PATH": "/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home/bin:/Users/freeforge/Documents/zed-dev-config/.local/bin:/opt/homebrew/opt/llvm/bin:/Users/freeforge/.cargo/bin:/usr/local/go/bin:/opt/homebrew/opt/node@24/bin:/opt/homebrew/bin:/Users/freeforge/.qoder/entry:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/opt/homebrew/sbin:/Users/freeforge/.local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Users/freeforge/.codex/tmp/arg0/codex-arg0tTy5VI:/Users/freeforge/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/freeforge/Library/pnpm/bin:/Users/freeforge/.docker/bin:/Users/freeforge/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Applications/ChatGPT.app/Contents/Resources:/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS",
-      "JAVA_HOME": "/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home",
-      "GOPATH": "/Users/freeforge/Documents/zed-dev-config/.local/go",
-      "GOCACHE": "/Users/freeforge/Documents/zed-dev-config/.local/cache/go-build",
-      "STATICCHECK_CACHE": "/Users/freeforge/Documents/zed-dev-config/.local/cache/staticcheck",
-      "UV_CACHE_DIR": "/Users/freeforge/Documents/zed-dev-config/.local/cache/uv",
-      "npm_config_cache": "/Users/freeforge/Documents/zed-dev-config/.local/cache/npm",
-      "UV_PYTHON_DOWNLOADS": "never"
-    },
     "mode": "test",
     "program": "$ZED_WORKTREE_ROOT"
   }

@@ -12,3 +12,5 @@
 **/htmlcov/
 **/.mvn/repository/
 .DS_Store
+
+coverage.out

@@ -9,10 +9,13 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(path.join(root, "templates/ts-js/package.json"));
 const ts = require("typescript");
-const candidates = [
-  path.join(os.homedir(), ".config/zed/settings.json"),
-  path.join(os.homedir(), "Library/Application Support/Zed/settings.json"),
-];
+const configHome = process.env.XDG_CONFIG_HOME;
+const candidates = process.platform === "win32"
+  ? [path.join(process.env.APPDATA || path.join(os.homedir(), "AppData/Roaming"), "Zed/settings.json")]
+  : [path.join(path.isAbsolute(configHome || "") ? configHome : path.join(os.homedir(), ".config"), "zed/settings.json")];
+if (process.platform === "darwin") {
+  candidates.push(path.join(os.homedir(), "Library/Application Support/Zed/settings.json"));
+}
 const existing = candidates.filter((p) => fs.existsSync(p));
 const explicit = process.argv[2];
 if (!explicit && existing.length > 1) {
